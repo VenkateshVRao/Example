@@ -1,0 +1,152 @@
+/* ====== Redwood-Inspired Styling ====== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background: #f7f7f7;
+  color: #1a1a1a;
+}
+
+.app-header {
+  background: #2c2c2c;
+  color: white;
+  padding: 16px 24px;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Search Section ===== */
+.search-section {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.search-section h2 {
+  margin-top: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #333;
+}
+
+.search-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.field label {
+  font-size: 14px;
+  color: #555;
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+  transition: all 0.2s ease;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: #0067ff;
+  background: #ffffff;
+}
+
+.search-section button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background: #0067ff;
+  color: white;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.search-section button:hover {
+  background: #0051cc;
+}
+
+/* ===== Table Styling ===== */
+.result-section,
+.detail-section {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.result-section h2,
+.detail-section h2 {
+  margin-top: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #333;
+}
+
+.table-title {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table thead {
+  background: #eaeaea;
+}
+
+table th {
+  padding: 10px;
+  font-weight: 700;
+  text-align: left;
+  color: #444;
+  border-bottom: 2px solid #ddd;
+}
+
+table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+tr:hover {
+  background: #f1f5ff;
+  cursor: pointer;
+}
+
+/* Highlight selected row */
+.selected-row {
+  background: #dbe7ff !important;
+  border-left: 4px solid #0067ff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .search-grid {
+    grid-template-columns: 1fr;
+  }
+
+  body {
+    padding: 10px;
+  }
+}
